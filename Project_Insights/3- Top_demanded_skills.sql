@@ -17,6 +17,7 @@ INNER JOIN
 ON
     skill_job.skill_id = skill_name.skill_id
     WHERE job_title_short = 'Data Analyst'
+      AND job_work_from_home = TRUE
 GROUP BY
     skill_job.skill_id,
     name_of_skill
